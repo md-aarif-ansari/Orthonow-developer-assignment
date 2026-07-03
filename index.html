@@ -1,0 +1,332 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expert Knee & Back Consultation | OrthoNow Bengaluru</title>
+  <meta name="description" content="Book your priority orthopaedic consultation at OrthoNow. Non-surgical knee and back pain treatment in Bengaluru.">
+  <style>
+    /* Premium UI - Basic CSS */
+    :root {
+      --navy: #0d2137;
+      --navy-light: #1e3a5f;
+      --teal: #0fa676;
+      --teal-hover: #0a7d59;
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --text: #333;
+      --muted: #666;
+      --border: #e0e6ed;
+      --error: #dc3545;
+      --radius: 12px;
+      --shadow: 0 10px 30px rgba(13, 33, 55, 0.1);
+    }
+    /* Floating WhatsApp Button */
+.whatsapp-fixed {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background-color: #25D366;
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  z-index: 999;
+  transition: transform 0.2s, background-color 0.2s;
+}
+.whatsapp-fixed:hover {
+  background-color: #128C7E;
+  transform: scale(1.1);
+}
+.whatsapp-fixed svg {
+  width: 32px;
+  height: 32px;
+  fill: currentColor;
+}
+
+
+
+
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; }
+    img { max-width: 100%; height: auto; display: block; }
+    a { text-decoration: none; color: inherit; }
+    /* Header */
+    header { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 100; border-bottom: 1px solid var(--border); }
+    .nav-container { max-width: 1200px; margin: 0 auto; padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 1.5rem; font-weight: 800; color: var(--navy); letter-spacing: -0.5px; }
+    .logo span { color: var(--teal); }
+    .call-btn { font-weight: 700; color: var(--navy); border: 2px solid var(--border); padding: 0.5rem 1rem; border-radius: 50px; transition: 0.2s; }
+    .call-btn:hover { border-color: var(--teal); color: var(--teal); }
+    /* Hero Section */
+    .hero { max-width: 1200px; margin: 3rem auto; padding: 0 1.5rem; display: grid; grid-template-columns: 1fr; gap: 3rem; align-items: center; }
+    @media (min-width: 900px) { .hero { grid-template-columns: 1.2fr 1fr; } }
+    
+    .hero-content h1 { font-size: clamp(2.5rem, 5vw, 3.5rem); font-weight: 900; line-height: 1.1; color: var(--navy); margin-bottom: 1.5rem; }
+    .hero-content h1 span { color: var(--teal); }
+    .hero-content p { font-size: 1.1rem; color: var(--muted); margin-bottom: 2rem; max-width: 500px; }
+    
+    .benefits { list-style: none; margin-bottom: 2rem; }
+    .benefits li { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; font-weight: 600; color: var(--navy); }
+    .icon-check { width: 24px; height: 24px; background: rgba(15, 166, 118, 0.15); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--teal); font-weight: bold; }
+    /* Hero Image */
+    .hero-img-wrap { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); position: relative; }
+    .hero-img-wrap img { width: 100%; height: 400px; object-fit: cover; }
+    .img-badge { position: absolute; bottom: 1.5rem; left: 1.5rem; background: white; padding: 0.8rem 1.2rem; border-radius: 8px; font-weight: 700; color: var(--navy); box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+    .img-badge span { color: #f59e0b; }
+    /* Booking Form Card */
+    .booking-section { background: var(--navy); padding: 4rem 1.5rem; margin-top: 2rem; }
+    .form-card { max-width: 500px; margin: 6rem auto 0; background: var(--surface); border-radius: var(--radius); padding: 2.5rem; box-shadow: var(--shadow); position: relative; z-index: 10; border: 1px solid var(--border); }
+    .form-card h2 { color: var(--navy); font-size: 1.8rem; margin-bottom: 0.5rem; text-align: center; }
+    .form-card p.sub { text-align: center; color: var(--muted); margin-bottom: 2rem; font-size: 0.95rem; }
+    .form-group { margin-bottom: 1.5rem; }
+    .form-group label { display: block; font-size: 0.85rem; font-weight: 700; color: var(--muted); margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.5px; }
+    .form-control { width: 100%; padding: 1rem; border: 2px solid var(--border); border-radius: 8px; font-size: 1rem; color: var(--navy); transition: 0.2s; background: var(--bg); }
+    .form-control:focus { outline: none; border-color: var(--teal); background: var(--surface); }
+    .error-msg { color: var(--error); font-size: 0.8rem; font-weight: 600; margin-top: 0.5rem; display: none; }
+    .form-group.has-error .form-control { border-color: var(--error); background: rgba(220, 53, 69, 0.05); }
+    .form-group.has-error .error-msg { display: block; }
+    .btn-submit { width: 100%; background: var(--teal); color: white; padding: 1.2rem; border: none; border-radius: 8px; font-size: 1.1rem; font-weight: 800; cursor: pointer; transition: 0.3s; box-shadow: 0 4px 15px rgba(15, 166, 118, 0.3); }
+    .btn-submit:hover { background: var(--teal-hover); transform: translateY(-2px); }
+    
+    .privacy { text-align: center; font-size: 0.75rem; color: var(--muted); margin-top: 1rem; }
+    /* Thank You State */
+    .thank-you { display: none; text-align: center; padding: 2rem 0; }
+    .ty-icon { width: 60px; height: 60px; background: rgba(15, 166, 118, 0.1); color: var(--teal); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; margin: 0 auto 1.5rem; }
+    .thank-you h3 { font-size: 1.8rem; color: var(--navy); margin-bottom: 1rem; }
+    .thank-you p { color: var(--muted); margin-bottom: 1.5rem; }
+    .btn-whatsapp { display: inline-flex; align-items: center; justify-content: center; background: #25D366; color: white; padding: 1rem 2rem; border-radius: 8px; font-weight: 700; transition: 0.2s; width: 100%; }
+    .btn-whatsapp:hover { background: #128C7E; }
+    /* Doctor Profile */
+    .doctor { max-width: 1000px; margin: 5rem auto; padding: 0 1.5rem; display: flex; flex-direction: column; gap: 2rem; align-items: center; text-align: center; }
+    @media (min-width: 768px) { .doctor { flex-direction: row; text-align: left; } }
+    .doc-img { width: 200px; height: 200px; border-radius: 50%; object-fit: cover; border: 5px solid var(--surface); box-shadow: var(--shadow); }
+    .doc-info h3 { font-size: 1.8rem; color: var(--navy); }
+    .doc-info h4 { color: var(--teal); font-weight: 600; margin-bottom: 1rem; }
+    .doc-info p { color: var(--muted); margin-bottom: 1rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
+    @media (min-width: 768px) { .tags { justify-content: flex-start; } }
+    .tag { background: var(--border); color: var(--navy); padding: 0.3rem 0.8rem; border-radius: 50px; font-size: 0.8rem; font-weight: 600; }
+    /* Testimonials */
+    .testimonials { background: var(--surface); padding: 5rem 1.5rem; }
+    .section-title { text-align: center; color: var(--navy); font-size: 2.2rem; margin-bottom: 3rem; }
+    .testi-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr; gap: 2rem; }
+    @media (min-width: 768px) { .testi-grid { grid-template-columns: repeat(3, 1fr); } }
+    .testi-card { background: var(--bg); padding: 2rem; border-radius: var(--radius); border: 1px solid var(--border); transition: 0.3s; }
+    .testi-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+    .stars { color: #f59e0b; margin-bottom: 1rem; font-size: 1.2rem; }
+    .testi-card p { font-style: italic; color: var(--text); margin-bottom: 1.5rem; }
+    .patient { display: flex; align-items: center; gap: 1rem; }
+    .patient img { width: 45px; height: 45px; border-radius: 50%; object-fit: cover; }
+    .patient-info strong { display: block; color: var(--navy); font-size: 0.9rem; }
+    .patient-info span { font-size: 0.8rem; color: var(--muted); }
+    /* Footer */
+    footer { background: var(--navy-light); color: white; padding: 2rem 1.5rem; text-align: center; }
+    .footer-content { max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 1rem; align-items: center; }
+    footer p { font-size: 0.9rem; color: #a8b2c1; }
+  </style>
+  <script>window.dataLayer = window.dataLayer || [];</script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <div class="logo">Ortho<span>Now</span></div>
+      <a href="tel:+918049100000" class="call-btn">+91 80 4910 0000</a>
+    </div>
+  </header>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Stop Living With Knee & Back Pain. <span>Get Expert Help.</span></h1>
+      <p>Working professionals aged 28–50 deserve more than generic advice. Direct access to senior orthopaedic consultants in Bengaluru.</p>
+      
+      <ul class="benefits">
+        <li><div class="icon-check">✓</div> 85% Non-Surgical Recovery Rate</li>
+        <li><div class="icon-check">✓</div> Same-Day Appointments Available</li>
+        <li><div class="icon-check">✓</div> 9 Premium Clinics Across Bengaluru</li>
+      </ul>
+    </div>
+    
+    <div class="hero-img-wrap">
+      <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&q=80" alt="Orthopaedic Consultation">
+      <div class="img-badge"><span>★ 4.8/5</span> from 12,000+ Patients</div>
+    </div>
+  </section>
+
+<!-- Floating WhatsApp Link with Logo -->
+<!-- Floating WhatsApp Button with PNG Link -->
+<a href="https://wa.me/918049100000?text=Hi,%20I%20want%20to%20book%20an%20orthopaedic%20consultation." 
+   class="whatsapp-fixed" 
+   target="_blank" 
+   rel="noopener noreferrer" 
+   title="Chat on WhatsApp">
+  <img src="https://static.vecteezy.com/system/resources/previews/016/716/480/original/whatsapp-icon-free-png.png" alt="WhatsApp Chat">
+</a>
+  <!-- Booking Form Area -->
+  <section class="booking-section">
+    <div class="form-card" id="booking">
+      
+      <div id="form-view">
+        <h2>Book a Priority Slot</h2>
+        <p class="sub">Fill in 2 details. We call you within 15 minutes.</p>
+        
+        <form id="lead-form" novalidate>
+          <div class="form-group" id="group-name">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" class="form-control" placeholder="e.g. Rahul Sharma" autocomplete="name">
+            <div class="error-msg">Please enter your full name.</div>
+          </div>
+          
+          <div class="form-group" id="group-phone">
+            <label for="phone">Mobile Number</label>
+            <input type="tel" id="phone" class="form-control" placeholder="10-digit number" maxlength="10" autocomplete="tel">
+            <div class="error-msg">Please enter a valid 10-digit Indian mobile number.</div>
+          </div>
+          <button type="submit" class="btn-submit" id="submit-btn">Reserve My Slot </button>
+        </form>
+        <p class="privacy">🔒 Protected under India's DPDP Act, 2023. Your data is safe.</p>
+      </div>
+      <!-- Thank You View -->
+      <div id="thank-you-view" class="thank-you">
+        <div class="ty-icon">✓</div>
+        <h3>You're all set, <span id="ty-name"></span>!</h3>
+        <p>Our clinical coordinator will call you within <strong>15 minutes</strong> to confirm your appointment slot.</p>
+        <a href="https://wa.me/918049100000" target="_blank" class="btn-whatsapp">Confirm via WhatsApp</a>
+      </div>
+    </div>
+  </section>
+  <!-- Doctor Profile -->
+  <section class="doctor">
+    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&q=80" alt="Dr. Anand Rao" class="doc-img">
+    <div class="doc-info">
+      <h3>Dr. Anand Rao — MBBS, MS (Ortho)</h3>
+      <h4>Chief Orthopaedic Consultant</h4>
+      <p>18+ years of clinical leadership across top tertiary hospitals. Specialises in minimally invasive joint preservation, knee cartilage restoration, and advanced disc management. Personally led orthopaedic departments and supervised hundreds of non-surgical recovery programmes.</p>
+      <div class="tags">
+        <span class="tag">Joint Preservation</span>
+        <span class="tag">Knee Specialist</span>
+        <span class="tag">Disc & Spine</span>
+        <span class="tag">Ex-HOD Orthopaedics</span>
+      </div>
+    </div>
+  </section>
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <h2 class="section-title">Professionals Like You, Pain-Free.</h2>
+    <div class="testi-grid">
+      
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"Had chronic lower back pain for 2 years. After 6 weeks at OrthoNow, I'm back to running 5K again. No surgery, no steroids."</p>
+        <div class="patient">
+          <img src="https://images.unsplash.com/photo-1499952127939-9bbf5af6c51c?w=150&q=80" alt="Priya M.">
+          <div class="patient-info">
+            <strong>Priya M.</strong>
+            <span>Product Manager</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"The doctor explained my MRI in plain language and gave me a plan I could actually follow. A completely different healthcare experience."</p>
+        <div class="patient">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&q=80" alt="Rohan S.">
+          <div class="patient-info">
+            <strong>Rohan S.</strong>
+            <span>Software Engineer</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"Booked at 9 PM. Got a callback at 9:05 PM. Appointment next morning. Knee pain down significantly in just 4 sessions."</p>
+        <div class="patient">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&q=80" alt="Anjali T.">
+          <div class="patient-info">
+            <strong>Anjali T.</strong>
+            <span>Finance Lead</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="logo" style="color:white;">Ortho<span style="color:var(--teal)">Now</span></div>
+      <p>&copy; 2026 OrthoNow Healthcare Pvt. Ltd. | DPDP Act (India) 2023 Compliant</p>
+      <p style="font-size:0.75rem; max-width:800px; color:#6c7a8f;">Disclaimer: All statistics, testimonials, and profiles are sample data for UI demonstration purposes. Not verified medical claims.</p>
+    </div>
+  </footer>
+  <!-- JavaScript for Validation & GTM -->
+  <script>
+    (function() {
+      'use strict';
+      const form = document.getElementById('lead-form');
+      const nameInput = document.getElementById('name');
+      const phoneInput = document.getElementById('phone');
+      const grpName = document.getElementById('group-name');
+      const grpPhone = document.getElementById('group-phone');
+      const formView = document.getElementById('form-view');
+      const tyView = document.getElementById('thank-you-view');
+      const tyName = document.getElementById('ty-name');
+      const submitBtn = document.getElementById('submit-btn');
+      let started = false;
+      // Real-time validation clearing
+      nameInput.addEventListener('input', () => { if(nameInput.value.trim()) grpName.classList.remove('has-error'); });
+      phoneInput.addEventListener('input', () => { if(/^[6-9]\d{9}$/.test(phoneInput.value)) grpPhone.classList.remove('has-error'); });
+      // Track Form Start
+      function trackStart() {
+        if (!started) {
+          started = true;
+          window.dataLayer.push({
+            'event': 'form_start',
+            'form_name': 'consultation_lead_form'
+          });
+          console.log("GTM Event Fired: form_start");
+        }
+      }
+      nameInput.addEventListener('focus', trackStart);
+      phoneInput.addEventListener('focus', trackStart);
+      // Handle Submit
+      form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const nameVal = nameInput.value.trim();
+        const phoneVal = phoneInput.value.trim();
+        
+        let nOk = nameVal !== '';
+        let pOk = /^[6-9]\d{9}$/.test(phoneVal);
+        // Apply error states
+        nOk ? grpName.classList.remove('has-error') : grpName.classList.add('has-error');
+        pOk ? grpPhone.classList.remove('has-error') : grpPhone.classList.add('has-error');
+        if (!nOk || !pOk) {
+          // Track Validation Error (Optional extra event)
+          console.log("Validation Failed");
+          return;
+        }
+        // Disable button to prevent double submit
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Reserving...';
+        // GTM Event for Conversion
+        window.dataLayer.push({
+          'event': 'consultation_form_submitted',
+          'lead_name': nameVal,
+          'clinic_location': 'Bengaluru'
+        });
+        console.log("GTM Event Fired: consultation_form_submitted");
+        // Swap to Thank You state
+        tyName.textContent = nameVal.split(' ')[0]; // Show first name
+        formView.style.display = 'none';
+        tyView.style.display = 'block';
+      });
+    })();
+  </script>
+</body>
+</html>
